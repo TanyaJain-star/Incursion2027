@@ -57,7 +57,7 @@ export default function Hero({ onRegisterClick }) {
     { label: 'DAYS', value: String(timeLeft.days).padStart(2, '0') },
     { label: 'HOURS', value: String(timeLeft.hours).padStart(2, '0') },
     { label: 'MINUTES', value: String(timeLeft.minutes).padStart(2, '0') },
-    { label: 'SECONDS', value: String(timeLeft.seconds).padStart(2, '0') },
+    { label: 'SECONDS', value: String(timeLeft.seconds).padStart(2, '0') ,}
   ];
 
   return (
@@ -89,17 +89,7 @@ export default function Hero({ onRegisterClick }) {
       <div className="relative z-20 mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
         {/* Left: Typography, Mission & CTAs */}
         <div className="text-center lg:col-span-7 lg:text-left">
-          <motion.div
-            initial={{ opacity: 0, y: -14 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="glass-panel-dark mb-5 inline-flex items-center gap-2.5 rounded-full border px-4 py-1.5"
-          >
-            <span className="h-2 w-2 animate-pulse rounded-full bg-[#27D982] shadow-[0_0_10px_#27D982]" />
-            <span className="text-xs font-medium tracking-[0.16em] text-[#AAB8B4] uppercase">
-              {eventConfig.identity.eventType}
-            </span>
-          </motion.div>
+          
 
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
@@ -120,6 +110,18 @@ export default function Hero({ onRegisterClick }) {
             <p className="text-[#AAB8B4]">{eventConfig.identity.taglineLine2}</p>
           </motion.div>
 
+           <motion.div
+            initial={{ opacity: 0, y: -14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="glass-panel-dark mx-auto mt-6 flex w-fit items-center gap-2.5 rounded-full border px-4 py-1.5 lg:mx-0"
+          >
+            <span className="h-2 w-2 animate-pulse rounded-full bg-[#27D982] shadow-[0_0_10px_#27D982]" />
+            <span className="text-xs font-medium tracking-[0.16em] text-[#AAB8B4] uppercase">
+              {eventConfig.identity.eventType}
+            </span>
+          </motion.div>
+
           {/* Organiser Details */}
           <motion.div
             initial={{ opacity: 0, y: 14 }}
@@ -134,7 +136,7 @@ export default function Hero({ onRegisterClick }) {
               {eventConfig.identity.clubName}
             </p>
             <p className="mt-0.5 text-xs tracking-[0.1em] text-[#AAB8B4] uppercase">
-              {eventConfig.identity.institutionShort} • Software &amp; Hardware Tracks
+              MITS DU Gwalior • Software &amp; Hardware Tracks
             </p>
           </motion.div>
 
@@ -175,7 +177,7 @@ export default function Hero({ onRegisterClick }) {
               <div className="glass-panel-dark flex items-center gap-3 rounded-xl border px-5 py-4">
                 <CheckCircle2 className="h-5 w-5 shrink-0 text-[#27D982]" />
                 <p className="text-sm font-medium text-[#F1F5F4]">
-                  All IN(C)URSION 2027 milestones have been completed. Thank you for participating!
+                  All INCURSION 2027 milestones have been completed. Thank you for participating!
                 </p>
               </div>
             ) : (
@@ -237,7 +239,7 @@ export default function Hero({ onRegisterClick }) {
           >
             <img
               src={eventConfig.images.doomCharacter}
-              alt="Doctor Doom — IN(C)URSION 2027"
+              alt="Doctor Doom — INCURSION 2027"
               className="aspect-[3/4] w-full object-cover object-top"
             />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#070A0D] via-transparent to-[#070A0D]/40" />

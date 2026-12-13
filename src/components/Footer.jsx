@@ -52,7 +52,7 @@ export default function Footer() {
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#27D982]" />
               <span>
                 <strong className="font-semibold text-[#F1F5F4]">Venue:</strong>{' '}
-                {eventConfig.identity.venue}
+                MITS DU Gwalior
               </span>
             </p>
             <div className="mt-5 flex items-center gap-3">
@@ -82,9 +82,7 @@ export default function Footer() {
           <p className="text-xs font-medium tracking-[0.14em] text-[#AAB8B4]">
             {eventConfig.identity.copyright}
           </p>
-          <p className="text-[11px] font-medium tracking-[0.14em] text-[#AAB8B4] uppercase">
-            12-HOUR NATIONAL-LEVEL HACKATHON • MITS GWALIOR
-          </p>
+          
         </div>
       </div>
     </footer>

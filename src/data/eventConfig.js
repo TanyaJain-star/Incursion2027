@@ -7,7 +7,7 @@
 
 export const eventConfig = {
   identity: {
-    name: 'IN(C)URSION 2027',
+    name: 'INCURSION 2027',
     taglineLine1: 'ONE REALITY.',
     taglineLine2: 'INFINITE POSSIBILITIES.',
     eventType: '12-HOUR NATIONAL-LEVEL HACKATHON',
@@ -15,7 +15,7 @@ export const eventConfig = {
     institution: 'MADHAV INSTITUTE OF TECHNOLOGY & SCIENCE (MITS), GWALIOR',
     institutionShort: 'MITS GWALIOR',
     venue: '[INSERT CONFIRMED VENUE NAME], MITS Gwalior',
-    copyright: '© 2027 IN(C)URSION. ALL RIGHTS RESERVED.',
+    copyright: '© 2027 INCURSION. ALL RIGHTS RESERVED.',
   },
 
   images: {
@@ -69,7 +69,7 @@ export const eventConfig = {
   about: {
     heading: 'BEYOND BOUNDARIES. INTO NEW REALITIES.',
     paragraphs: [
-      'IN(C)URSION 2027 is a national-level, 12-hour hackathon organised by the Innovation & DIY Club of MITS Gwalior. Inspired by the idea of multiple realities converging, the event brings together creative thinkers, problem-solvers, and aspiring innovators to tackle real-world challenges.',
+      'INCURSION 2027 is a national-level, 12-hour hackathon organised by the Innovation & DIY Club of MITS Gwalior. Inspired by the idea of multiple realities converging, the event brings together creative thinkers, problem-solvers, and aspiring innovators to tackle real-world challenges.',
       'With dedicated Software and Hardware problem statement tracks, participants will collaborate, experiment, and transform bold ideas into meaningful solutions.',
       "It's more than a competition — it's an opportunity to innovate, connect, and build something that matters.",
     ],
@@ -223,14 +223,14 @@ export const eventConfig = {
   timeline: {
     heading: 'EVERY SECOND SHAPES A REALITY.',
     subheading:
-      'Official schedule for IN(C)URSION 2027 — a 12-hour national-level hackathon.',
+      'Official schedule for INCURSION 2027 — a 12-hour national-level hackathon.',
     milestones: [
       {
         phase: '01',
-        name: 'IN(C)URSION 2027 Launch',
+        name: 'INCURSION 2027 Launch',
         date: '15 December 2026',
         targetISO: '2026-12-15T00:00:00+05:30',
-        description: 'Official launch of IN(C)URSION 2027 and release of Software & Hardware problem statements.',
+        description: 'Official launch of INCURSION 2027 and release of Software & Hardware problem statements.',
       },
       {
         phase: '02',

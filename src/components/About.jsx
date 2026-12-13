@@ -65,7 +65,7 @@ export default function About() {
           >
             <div className="glass-panel-dark mb-4 inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-medium tracking-[0.16em] text-[#27D982] uppercase">
               <span className="h-1.5 w-1.5 rounded-full bg-[#27D982] shadow-[0_0_8px_#27D982]" />
-              ABOUT IN(C)URSION 2027
+              ABOUT INCURSION 2027
             </div>
 
             <h1 className="text-3xl font-bold tracking-tight text-[#F1F5F4] uppercase sm:text-4xl lg:text-5xl">

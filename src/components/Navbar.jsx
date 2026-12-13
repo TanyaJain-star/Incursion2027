@@ -43,10 +43,10 @@ export default function Navbar({ onRegisterClick }) {
           </div>
           <div className="flex flex-col">
             <span className="text-sm font-bold tracking-[0.12em] text-[#F1F5F4] sm:text-base">
-              IN(C)URSION <span className="text-[#27D982]">2027</span>
+              INCURSION <span className="text-[#27D982]">2027</span>
             </span>
             <span className="text-[10px] font-medium tracking-[0.18em] text-[#AAB8B4] uppercase">
-              MITS GWALIOR
+              MITS DU GWALIOR
             </span>
           </div>
         </Link>
